@@ -32,3 +32,5 @@ dist/
 # IDE files
 .idea/
 .vscode/
+# Local database configuration
+backend/src/main/resources/application-local.properties
